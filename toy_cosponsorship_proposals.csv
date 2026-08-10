@@ -1,0 +1,31 @@
+bill,date,proponents,summary,status
+B01,2026-01-10,"Ana, Bob, Carla",School funding,Approved
+B02,2026-01-17,"Ana, Bob",Teacher training,Pending
+B03,2026-01-24,"Carla, Diego",Health services,Approved
+B04,2026-01-31,"Ana, Diego",Local infrastructure,Pending
+B05,2026-02-07,"Elena, Felipe, Gabriela",Renewable energy incentives,Approved
+B06,2026-02-14,"Felipe, Gabriela, Hugo",Small business credit,Pending
+B07,2026-02-21,"Elena, Hugo, Isabel",Water infrastructure,Approved
+B08,2026-02-28,"Gabriela, Isabel, Javier",Public transportation,Pending
+B09,2026-03-07,"Kevin, Laura, Mateo",Police modernization,Approved
+B10,2026-03-14,"Laura, Mateo, Natalia",Primary health care,Pending
+B11,2026-03-21,"Kevin, Natalia, Oscar",Digital government services,Approved
+B12,2026-03-28,"Mateo, Oscar, Patricia",Rural road maintenance,Pending
+B13,2026-04-04,"Quinn, Rosa, Samuel",University scholarships,Approved
+B14,2026-04-11,"Rosa, Samuel, Teresa",Affordable housing,Pending
+B15,2026-04-18,"Quinn, Teresa, Ursula",Waste management,Approved
+B16,2026-04-25,"Samuel, Ursula, Victor",Agricultural insurance,Pending
+B17,2026-05-02,"Wendy, Xavier, Yasmin",Cybersecurity standards,Approved
+B18,2026-05-09,"Xavier, Yasmin, Zach",Public procurement reform,Pending
+B19,2026-05-16,"Wendy, Zach, Ana",Coastal protection,Approved
+B20,2026-05-23,"Yasmin, Ana, Bob",Early childhood education,Pending
+B21,2026-05-30,"Carla, Elena, Kevin, Bruno",Regional hospital investment,Approved
+B22,2026-06-06,"Diego, Felipe, Laura, Carmen",Urban mobility grants,Pending
+B23,2026-06-13,"Gabriela, Mateo, Quinn, Daniel",Food security program,Approved
+B24,2026-06-20,"Hugo, Natalia, Rosa, Eva",Clean water standards,Pending
+B25,2026-06-27,"Isabel, Oscar, Samuel, Bruno",Technical education,Approved
+B26,2026-07-04,"Javier, Patricia, Teresa, Carmen",Municipal finance reform,Pending
+B27,2026-07-11,"Ursula, Victor, Wendy, Daniel",Forest conservation,Approved
+B28,2026-07-18,"Victor, Xavier, Zach, Eva",National broadband expansion,Pending
+B29,2026-07-25,"Patricia, Javier, Kevin, Bruno",Emergency preparedness,Approved
+B30,2026-08-01,"Bob, Laura, Quinn, Carmen",Pension system reform,Pending
