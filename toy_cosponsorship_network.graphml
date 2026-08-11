@@ -1,0 +1,465 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d2" for="node" attr.name="party" attr.type="string"/>
+<key id="d1" for="node" attr.name="votes" attr.type="long"/>
+<key id="d0" for="node" attr.name="bipartite" attr.type="string"/>
+<graph edgedefault="undirected"><node id="Ana">
+  <data key="d0">legislator</data>
+  <data key="d1">1857</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Bob">
+  <data key="d0">legislator</data>
+  <data key="d1">5385</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Carla">
+  <data key="d0">legislator</data>
+  <data key="d1">2428</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Diego">
+  <data key="d0">legislator</data>
+  <data key="d1">7672</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Elena">
+  <data key="d0">legislator</data>
+  <data key="d1">5367</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Felipe">
+  <data key="d0">legislator</data>
+  <data key="d1">2764</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Gabriela">
+  <data key="d0">legislator</data>
+  <data key="d1">1625</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Hugo">
+  <data key="d0">legislator</data>
+  <data key="d1">7211</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Isabel">
+  <data key="d0">legislator</data>
+  <data key="d1">9785</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Javier">
+  <data key="d0">legislator</data>
+  <data key="d1">6442</data>
+  <data key="d2">Party A</data>
+</node>
+<node id="Kevin">
+  <data key="d0">legislator</data>
+  <data key="d1">6583</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Laura">
+  <data key="d0">legislator</data>
+  <data key="d1">1850</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Mateo">
+  <data key="d0">legislator</data>
+  <data key="d1">3615</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Natalia">
+  <data key="d0">legislator</data>
+  <data key="d1">3212</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Oscar">
+  <data key="d0">legislator</data>
+  <data key="d1">6524</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Patricia">
+  <data key="d0">legislator</data>
+  <data key="d1">6468</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Quinn">
+  <data key="d0">legislator</data>
+  <data key="d1">5016</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Rosa">
+  <data key="d0">legislator</data>
+  <data key="d1">3683</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Samuel">
+  <data key="d0">legislator</data>
+  <data key="d1">1027</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Teresa">
+  <data key="d0">legislator</data>
+  <data key="d1">8147</data>
+  <data key="d2">Party B</data>
+</node>
+<node id="Ursula">
+  <data key="d0">legislator</data>
+  <data key="d1">2435</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Victor">
+  <data key="d0">legislator</data>
+  <data key="d1">7186</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Wendy">
+  <data key="d0">legislator</data>
+  <data key="d1">2144</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Xavier">
+  <data key="d0">legislator</data>
+  <data key="d1">1108</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Yasmin">
+  <data key="d0">legislator</data>
+  <data key="d1">6168</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Zach">
+  <data key="d0">legislator</data>
+  <data key="d1">8345</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Bruno">
+  <data key="d0">legislator</data>
+  <data key="d1">2671</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Carmen">
+  <data key="d0">legislator</data>
+  <data key="d1">1719</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Daniel">
+  <data key="d0">legislator</data>
+  <data key="d1">2519</data>
+  <data key="d2">Party C</data>
+</node>
+<node id="Eva">
+  <data key="d0">legislator</data>
+  <data key="d1">3329</data>
+  <data key="d2">Party C</data>
+</node>
+<edge source="Ana" target="Wendy">
+  <data key="d3">1</data>
+</edge>
+<edge source="Ana" target="Bob">
+  <data key="d3">3</data>
+</edge>
+<edge source="Ana" target="Yasmin">
+  <data key="d3">1</data>
+</edge>
+<edge source="Ana" target="Zach">
+  <data key="d3">1</data>
+</edge>
+<edge source="Ana" target="Diego">
+  <data key="d3">1</data>
+</edge>
+<edge source="Ana" target="Carla">
+  <data key="d3">1</data>
+</edge>
+<edge source="Bob" target="Quinn">
+  <data key="d3">1</data>
+</edge>
+<edge source="Bob" target="Yasmin">
+  <data key="d3">1</data>
+</edge>
+<edge source="Bob" target="Laura">
+  <data key="d3">1</data>
+</edge>
+<edge source="Bob" target="Carla">
+  <data key="d3">1</data>
+</edge>
+<edge source="Bob" target="Carmen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Carla" target="Kevin">
+  <data key="d3">1</data>
+</edge>
+<edge source="Carla" target="Bruno">
+  <data key="d3">1</data>
+</edge>
+<edge source="Carla" target="Diego">
+  <data key="d3">1</data>
+</edge>
+<edge source="Carla" target="Elena">
+  <data key="d3">1</data>
+</edge>
+<edge source="Diego" target="Felipe">
+  <data key="d3">1</data>
+</edge>
+<edge source="Diego" target="Laura">
+  <data key="d3">1</data>
+</edge>
+<edge source="Diego" target="Carmen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Elena" target="Felipe">
+  <data key="d3">1</data>
+</edge>
+<edge source="Elena" target="Kevin">
+  <data key="d3">1</data>
+</edge>
+<edge source="Elena" target="Hugo">
+  <data key="d3">1</data>
+</edge>
+<edge source="Elena" target="Bruno">
+  <data key="d3">1</data>
+</edge>
+<edge source="Elena" target="Gabriela">
+  <data key="d3">1</data>
+</edge>
+<edge source="Elena" target="Isabel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Felipe" target="Laura">
+  <data key="d3">1</data>
+</edge>
+<edge source="Felipe" target="Hugo">
+  <data key="d3">1</data>
+</edge>
+<edge source="Felipe" target="Gabriela">
+  <data key="d3">2</data>
+</edge>
+<edge source="Felipe" target="Carmen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Gabriela" target="Quinn">
+  <data key="d3">1</data>
+</edge>
+<edge source="Gabriela" target="Hugo">
+  <data key="d3">1</data>
+</edge>
+<edge source="Gabriela" target="Isabel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Gabriela" target="Javier">
+  <data key="d3">1</data>
+</edge>
+<edge source="Gabriela" target="Daniel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Gabriela" target="Mateo">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hugo" target="Natalia">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hugo" target="Eva">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hugo" target="Rosa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Hugo" target="Isabel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Isabel" target="Samuel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Isabel" target="Bruno">
+  <data key="d3">1</data>
+</edge>
+<edge source="Isabel" target="Javier">
+  <data key="d3">1</data>
+</edge>
+<edge source="Isabel" target="Oscar">
+  <data key="d3">1</data>
+</edge>
+<edge source="Javier" target="Teresa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Javier" target="Patricia">
+  <data key="d3">2</data>
+</edge>
+<edge source="Javier" target="Kevin">
+  <data key="d3">1</data>
+</edge>
+<edge source="Javier" target="Bruno">
+  <data key="d3">1</data>
+</edge>
+<edge source="Javier" target="Carmen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kevin" target="Natalia">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kevin" target="Oscar">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kevin" target="Patricia">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kevin" target="Laura">
+  <data key="d3">1</data>
+</edge>
+<edge source="Kevin" target="Bruno">
+  <data key="d3">2</data>
+</edge>
+<edge source="Kevin" target="Mateo">
+  <data key="d3">1</data>
+</edge>
+<edge source="Laura" target="Natalia">
+  <data key="d3">1</data>
+</edge>
+<edge source="Laura" target="Quinn">
+  <data key="d3">1</data>
+</edge>
+<edge source="Laura" target="Carmen">
+  <data key="d3">2</data>
+</edge>
+<edge source="Laura" target="Mateo">
+  <data key="d3">2</data>
+</edge>
+<edge source="Mateo" target="Natalia">
+  <data key="d3">1</data>
+</edge>
+<edge source="Mateo" target="Patricia">
+  <data key="d3">1</data>
+</edge>
+<edge source="Mateo" target="Quinn">
+  <data key="d3">1</data>
+</edge>
+<edge source="Mateo" target="Oscar">
+  <data key="d3">1</data>
+</edge>
+<edge source="Mateo" target="Daniel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Natalia" target="Eva">
+  <data key="d3">1</data>
+</edge>
+<edge source="Natalia" target="Rosa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Natalia" target="Oscar">
+  <data key="d3">1</data>
+</edge>
+<edge source="Oscar" target="Patricia">
+  <data key="d3">1</data>
+</edge>
+<edge source="Oscar" target="Samuel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Oscar" target="Bruno">
+  <data key="d3">1</data>
+</edge>
+<edge source="Patricia" target="Teresa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Patricia" target="Bruno">
+  <data key="d3">1</data>
+</edge>
+<edge source="Patricia" target="Carmen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Quinn" target="Teresa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Quinn" target="Rosa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Quinn" target="Carmen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Quinn" target="Ursula">
+  <data key="d3">1</data>
+</edge>
+<edge source="Quinn" target="Samuel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Quinn" target="Daniel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Rosa" target="Teresa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Rosa" target="Eva">
+  <data key="d3">1</data>
+</edge>
+<edge source="Rosa" target="Samuel">
+  <data key="d3">2</data>
+</edge>
+<edge source="Samuel" target="Victor">
+  <data key="d3">1</data>
+</edge>
+<edge source="Samuel" target="Teresa">
+  <data key="d3">1</data>
+</edge>
+<edge source="Samuel" target="Bruno">
+  <data key="d3">1</data>
+</edge>
+<edge source="Samuel" target="Ursula">
+  <data key="d3">1</data>
+</edge>
+<edge source="Teresa" target="Ursula">
+  <data key="d3">1</data>
+</edge>
+<edge source="Teresa" target="Carmen">
+  <data key="d3">1</data>
+</edge>
+<edge source="Ursula" target="Wendy">
+  <data key="d3">1</data>
+</edge>
+<edge source="Ursula" target="Victor">
+  <data key="d3">2</data>
+</edge>
+<edge source="Ursula" target="Daniel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Victor" target="Wendy">
+  <data key="d3">1</data>
+</edge>
+<edge source="Victor" target="Xavier">
+  <data key="d3">1</data>
+</edge>
+<edge source="Victor" target="Zach">
+  <data key="d3">1</data>
+</edge>
+<edge source="Victor" target="Eva">
+  <data key="d3">1</data>
+</edge>
+<edge source="Victor" target="Daniel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Wendy" target="Xavier">
+  <data key="d3">1</data>
+</edge>
+<edge source="Wendy" target="Zach">
+  <data key="d3">1</data>
+</edge>
+<edge source="Wendy" target="Yasmin">
+  <data key="d3">1</data>
+</edge>
+<edge source="Wendy" target="Daniel">
+  <data key="d3">1</data>
+</edge>
+<edge source="Xavier" target="Zach">
+  <data key="d3">2</data>
+</edge>
+<edge source="Xavier" target="Yasmin">
+  <data key="d3">2</data>
+</edge>
+<edge source="Xavier" target="Eva">
+  <data key="d3">1</data>
+</edge>
+<edge source="Yasmin" target="Zach">
+  <data key="d3">1</data>
+</edge>
+<edge source="Zach" target="Eva">
+  <data key="d3">1</data>
+</edge>
+</graph></graphml>
